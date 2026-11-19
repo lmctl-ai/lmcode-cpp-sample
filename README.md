@@ -1,5 +1,7 @@
 # lmcode C++ shop sample
 
+Documentation: [Quick reference](https://www.lmctl.com/tools/lmcode-cpp-sample/) | [LLM skill](https://www.lmctl.com/tools/lmcode-cpp-sample/skill.html) | [Guide](https://www.lmctl.com/tools/lmcode-cpp-sample/guide.html) | [Reference](https://www.lmctl.com/tools/lmcode-cpp-sample/reference.html)
+
 **Agent entry point:** this is a complete C++17 host, not another interpreter.
 Read these three files first: [domain types](src/shop.hpp), [bindings](src/shop.cpp),
 and [CLI](src/main.cpp). The SDK is header-only; the host needs only the C++
