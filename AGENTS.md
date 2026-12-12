@@ -2,6 +2,13 @@
 
 lmcode-cpp-sample is a runnable sample showing how to embed lmcode in a host: a C++17 shop host on the header-only lmcode SDK. It is a teaching sample, not a general interpreter.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmcode-cpp-sample
+depends_on: lmctl-ai/lmcode-cpp
+```
+
 ## Start here
 
 Read [durable-memory/index.md](durable-memory/index.md) first, then README.md. Source files to read: src/shop.hpp (domain types), src/shop.cpp (bindings), src/main.cpp (CLI). The portable contract is sample-suite/CONTRACT.md.
